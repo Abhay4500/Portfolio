@@ -1,5 +1,5 @@
 
-import { ExternalLink, Link } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
 import './Projects.css';
 
 const Projects = () => {
